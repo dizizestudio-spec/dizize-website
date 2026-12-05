@@ -3,25 +3,120 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>DIZIZE | Websites for Local Businesses</title>
-<meta name="description" content="DIZIZE builds simple websites for local businesses in India.">
+<title>DIZIZE | Websites for Local Businesses in India</title>
+<meta name="description" content="DIZIZE builds simple, mobile-friendly websites for restaurants, clinics, salons, gyms, shops and schools in India.">
+<meta name="theme-color" content="#111827">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
 <style>
 :root{--charcoal:#111827;--orange:#F97316;--white:#FFFFFF;--grey:#F3F4F6}
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:'Inter',Arial,sans-serif;background:var(--charcoal);color:var(--white);min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:24px}
-h1{font-family:'Poppins',Arial,sans-serif;font-size:clamp(2.5rem,12vw,5rem);font-weight:700}
-h1 span{color:var(--orange)}
-p{margin-top:16px;color:var(--grey);font-size:1.1rem}
-a{display:inline-block;margin-top:28px;background:var(--orange);color:var(--charcoal);padding:14px 28px;border-radius:8px;text-decoration:none;font-weight:500}
+html{scroll-behavior:smooth}
+body{font-family:'Inter',Arial,sans-serif;background:var(--charcoal);color:var(--white);line-height:1.6}
+h1,h2,h3,.logo{font-family:'Poppins',Arial,sans-serif;line-height:1.2}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{padding:18px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-size:1.5rem;font-weight:700;color:var(--white);text-decoration:none}
+.logo span,h1 span{color:var(--orange)}
+.nav a{color:var(--grey);text-decoration:none;font-weight:500}
+.btn{display:inline-block;background:var(--orange);color:var(--charcoal);padding:14px 26px;border-radius:8px;text-decoration:none;font-weight:500}
+.hero{padding:56px 0 72px}
+h1{font-size:clamp(2rem,8vw,3.4rem);font-weight:700;max-width:14em}
+.hero p{margin:18px 0 28px;color:var(--grey);font-size:1.1rem;max-width:36em}
+section{padding:56px 0}
+h2{font-size:clamp(1.5rem,5vw,2.1rem);margin-bottom:24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:12px;padding:22px}
+.card h3{font-size:1.1rem;margin-bottom:8px;color:var(--orange)}
+.card p{color:var(--grey)}
+.light{background:var(--grey);color:var(--charcoal)}
+.light .card{background:var(--white);border:1px solid #E5E7EB}
+.light .card h3{color:var(--charcoal)}
+.light .card p{color:var(--charcoal)}
+.tags{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.tags li{background:var(--white);border:1px solid #E5E7EB;padding:8px 16px;border-radius:999px;font-weight:500}
+.num{display:inline-flex;width:36px;height:36px;border-radius:50%;background:var(--orange);color:var(--charcoal);align-items:center;justify-content:center;font-weight:700;margin-bottom:10px}
+.mail{color:var(--orange);font-weight:500}
+.contact p{color:var(--grey);margin-bottom:20px}
+footer{padding:28px 0;text-align:center;color:var(--grey);font-size:.9rem;border-top:1px solid rgba(255,255,255,.12)}
 </style>
 </head>
 <body>
-<main>
-<h1>DIZIZE<span>.</span></h1>
-<p>Websites for local businesses. Coming soon.</p>
-<a href="https://instagram.com/dizize.studio">Follow us on Instagram</a>
+
+<header>
+<div class="wrap">
+<a class="logo" href="#top">DIZIZE<span>.</span></a>
+<nav class="nav"><a href="#contact">Contact</a></nav>
+</div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+<div class="wrap">
+<h1>Get your local business online<span>.</span></h1>
+<p>DIZIZE builds simple, mobile-friendly websites for restaurants, clinics, salons, gyms, shops and schools in India.</p>
+<a class="btn" href="https://instagram.com/dizize.studio">Message us on Instagram</a>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>What we build</h2>
+<div class="grid">
+<div class="card"><h3>One-page business website</h3><p>Your name, what you offer, timings and contact details in one clean page.</p></div>
+<div class="card"><h3>Phone-first design</h3><p>Designed for phones, because many local customers search on their phones.</p></div>
+<div class="card"><h3>Call and map buttons</h3><p>Customers can tap to call you or open your location in Google Maps.</p></div>
+<div class="card"><h3>Menu or price list</h3><p>Show your menu, services or fees clearly so customers know what to expect.</p></div>
+</div>
+</div>
+</section>
+
+<section class="light">
+<div class="wrap">
+<h2>Who we help</h2>
+<ul class="tags">
+<li>Restaurants</li><li>Clinics</li><li>Salons</li><li>Gyms</li><li>Shops</li><li>Schools</li>
+</ul>
+</div>
+</section>
+
+<section>
+<div class="wrap">
+<h2>How it works</h2>
+<div class="grid">
+<div class="card"><span class="num">1</span><h3>Message us</h3><p>Tell us about your business on Instagram or email.</p></div>
+<div class="card"><span class="num">2</span><h3>See the plan</h3><p>We share what your website could look like before you decide.</p></div>
+<div class="card"><span class="num">3</span><h3>Approve and publish</h3><p>Nothing goes online until you say yes.</p></div>
+</div>
+</div>
+</section>
+
+<section class="light">
+<div class="wrap">
+<h2>Coming soon</h2>
+<div class="grid">
+<div class="card"><h3>Demo projects</h3><p>Sample websites for different business types. Each one will be clearly labelled as a demo project.</p></div>
+<div class="card"><h3>Packages</h3><p>Simple website packages with clear prices will be added here.</p></div>
+</div>
+</div>
+</section>
+
+<section class="contact" id="contact">
+<div class="wrap">
+<h2>Say hello</h2>
+<p>Have a business with no website? Send us a message.</p>
+<a class="btn" href="https://instagram.com/dizize.studio">Instagram: @dizize.studio</a>
+<p style="margin-top:20px">Email: <a class="mail" href="mailto:dizize.studio@gmail.com">dizize.studio@gmail.com</a></p>
+</div>
+</section>
+
 </main>
+
+<footer>
+<div class="wrap">&copy; 2026 DIZIZE. Websites for local businesses in India.</div>
+</footer>
+
 </body>
 </html>
